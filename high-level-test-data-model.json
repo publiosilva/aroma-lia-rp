@@ -1,0 +1,49 @@
+{
+    "filePath": "",
+    "isExclusive": false,
+    "isIgnored": false,
+    "name": "",
+    "tests": [
+      {
+        "asserts": [
+          {
+            "literalActual": "",
+            "matcher": "",
+            "literalExpected": "",
+            "message": "",
+            "startLine": 0,
+            "endLine": 0,
+            "startColumn": 0,
+            "endColumn": 0
+          }
+        ],
+        "endLine": 0,
+        "events": [
+          {
+            "endLine": 0,
+            "name": "",
+            "startLine": 0,
+            "type": "",
+            "startColumn": 0,
+            "endColumn": 0
+          }
+        ],
+        "isExclusive": false,
+        "isIgnored": false,
+        "name": "",
+        "startLine": 0,
+        "startColumn": 0,
+        "statements": [
+          {
+            "type": "",
+            "startLine": 0,
+            "endLine": 0,
+            "startColumn": 0,
+            "endColumn": 0
+          }
+        ],
+        "endColumn": 0
+      }
+    ]
+  }
+  
